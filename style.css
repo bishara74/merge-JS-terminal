@@ -1,0 +1,101 @@
+* {
+  font-family: 'Press Start 2P';
+  color: #CCCCCC;
+  background-color: #0D0D0D;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin: 70px 0;
+  font-weight: 400;
+  font-size: 40px;
+}
+
+
+.game-box {
+  padding: 40px 110px;
+  border-radius: 25px;
+  display: inline-block;
+  border: 2px solid #00FFFF;
+}
+
+.form-group label {
+  font-weight: 400;
+  display: block;
+  margin: 10px;
+  font-size: 16px;
+}
+
+input[type="text"],
+select {
+  width: 250px;
+  font-weight: 400;
+  padding: 10px;
+  margin: 10px;
+  border: 2px solid #00FFFF;
+  border-radius: 10px;
+  font-size: 16px;
+  text-align: center;
+}
+
+input[type="text"]:focus,
+select:focus {
+  box-shadow: 0 0 10px #0FF;
+}
+
+
+.play-btn {
+  margin: 20px;
+  padding: 15px 40px;
+  font-size: 16px;
+  font-weight: 400;
+  border: 2px solid #00FFFF;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.play-btn:hover {
+  background-color: #00FFFF;
+  color: #000;
+}
+.select-container {
+  position: relative;  /* needed for positioning the arrow */
+  display: inline-block;
+}
+
+.select-container select {
+  -webkit-appearance: none; /* Safari/Chrome */
+  -moz-appearance: none;    /* Firefox */
+  appearance: none;         /* Standard */
+
+}
+.select-container select::-ms-expand {
+  display: none;
+}
+
+.select-container::after {
+  content: "▽";          
+  position: absolute;
+  top: 50%;                    
+  right: 15px;                 
+  transform: translateY(-50%);
+  cursor: pointer; 
+  pointer-events: none;       
+  font-size: 25px;
+  color: #0FF;
+}
+

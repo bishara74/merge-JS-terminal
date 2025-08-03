@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Merge JS Terminal</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" 
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 id="title">MERGE JS TERMINAL</h1>
+    
+    <div class="game-box">
+      <div class="form-group">
+        <label for="playerName">NAME:</label>
+        <input type="text" id="playerName" value="PLAYER 1">
+      </div>
+
+      <div class="form-group">
+        <label for="difficulty">DIFFICULTY:</label>
+        <div class="select-container">
+          <select id="difficulty">
+            <option value="easy" selected>EASY</option>
+            <option value="medium">MEDIUM</option>
+            <option value="hard">HARD</option>
+          </select>
+        </div>
+      </div>
+      
+      <button class="play-btn">PLAY</button>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
