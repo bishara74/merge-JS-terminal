@@ -1,38 +1,43 @@
-Declaration
+# Merge JS Terminal - A Web-Based Tech Evolution Game
 
-<Bishara Hodali>
-<IYZRW6>
+![Game Screenshot](https://raw.githubusercontent.com/bishara74/merge-JS-terminal/main/images/game.png)
 
-This solution was submitted by the named student for the Web Programming / Web Development 2 course "JavaScript Assignment."
+Merge JS Terminal is an interactive, browser-based puzzle game where players merge technology icons to discover their next stage of evolution. Starting with basic elements, players combine identical tiles on a grid to unlock more advanced technologies, learning about their history along the way. The game features multiple difficulty levels, a scoring system, and a local leaderboard.
 
-I declare that this solution is my own work. I have not copied or used solutions from third parties. I have not shared my solution with other students, nor have I published it online. I have not used AI-generated code. According to ELTE HKR 377/A. §, if I use unauthorized resources or provide unauthorized help to other students, I will not be able to complete the course.
+This project was built from scratch using **vanilla JavaScript (ES6)** to demonstrate strong foundational programming skills, including complex state management, DOM manipulation, and object-oriented principles.
 
-ELTE Student Requirements System, IK Special Part, 377/A. §: "A student who, during an assessment (exam, midterm, or assignment) that requires the development of a computer program or module, uses resources not permitted by the instructor or provides unauthorized help to another student, commits an academic violation and will not be able to complete the course or earn its credits."
+---
 
-Completed Tasks
+## Features
 
-Minimum Requirements (8 points)
-- [x] README.md – The game documentation is properly completed and included. (0 points)
-- [x] Avoiding Disallowed Practices – The listed bad practices have not been used. No points are awarded, but it is mandatory. (0 points)
-- [x] Displaying the Game Board – When the game starts, the game screen appears, generating a board of selectable size (4x4, 6x6, 8x8). (1 point)
-- [x] Random Starting Technologies – At the start of the game, 4, 6, or 8 random level 1 technologies are placed on the board. (2 points)
-- [x] Tooltip System – Hovering over an element for 3 seconds displays a tooltip with the evolution chain and description. (1 point)
-- [x] Generating New Technologies – The player can generate new level 1 technologies on the board (by clicking on an empty cell or the "DRAW" button). (2 points)
-- [x] Merging Technologies – If two identical elements merge, a higher-level technology is created. (2 points)
+* **Dynamic Gameplay Grid:** An interactive grid where players merge technology tiles.
+* **Multiple Difficulty Levels:** Choose from Easy (4x4), Medium (6x6), or Hard (8x8) modes, which adjust the board size and game timer.
+* **Evolution Chains:** Discover 10 different technology evolution chains, from Markup and Styling to Databases and IDEs.
+* **Scoring & Timer:** Race against the clock to complete evolution chains and maximize your score.
+* **Local Leaderboard:** Top scores for each difficulty are saved to the browser's `localStorage` to track high scores.
+* **Informative Tooltips:** Hovering over a technology for 3 seconds reveals a detailed tooltip with its evolution path.
+* **Weighted Random Generation:** The appearance of new tiles is weighted based on the selected difficulty, offering a balanced challenge.
 
-Core Tasks (12 points)
-- [x] Start Screen – The player can enter their name and choose a difficulty level. (1 point)
-- [x] Game UI – The player's name, score, and the level's time limit are displayed. (1 point)
-- [x] Game UI – The selected difficulty level determines the time limit, board size, and available evolution elements. (3 points)
-- [x] Scoring – Completing evolution chains adds points to the total score and the respective technology's score. (2 points)
-- [x] Time Management – The time limit (10-15-20 minutes) decreases as the game progresses. (1 point)
-- [x] Time Management – The game ends when the set time limit runs out. (1 point)
-- [ ] Game Over Screen – A popup appears at the end of the game displaying the results. (1 point)
-- [x] Leaderboard – The final score is compared to the top scores for the selected difficulty level. (1 point)
-- [x] Polished Appearance – The game has a visually appropriate design (grid layout, tooltip animations, icons). (1 point)
+---
 
-Bonus Tasks (5 points)
-- [x] Step Animations – Merging technologies includes an animated transition. (1 point)
-- [x] Weighted Random Generation – New technology generation takes difficulty level into account. (1 point)
-- [ ] Save Feature – The game continuously saves its state to localStorage. If a saved state exists when the page loads, it is restored; otherwise, a new game starts. (2 points)
-- [x] Restart Option – The Game Over screen provides options to start a new game or restart with the same settings. (1 point)
+## Tech Stack
+
+This project was built from the ground up with a focus on core web technologies, without relying on any external frameworks.
+
+* **JavaScript (ES6 Modules)**
+* **HTML5**
+* **CSS3**
+
+---
+
+## How to Run
+
+1.  Clone the repository:
+    ```bash
+    git clone [https://github.com/bishara74/merge-JS-terminal.git](https://github.com/bishara74/merge-JS-terminal.git)
+    ```
+2.  Navigate into the project directory:
+    ```bash
+    cd merge-JS-terminal
+    ```
+3.  Open the `index.html` file in your web browser.
