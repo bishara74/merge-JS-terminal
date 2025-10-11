@@ -1,6 +1,7 @@
 # Merge JS Terminal - A Web-Based Tech Evolution Game
 
-![Game Screenshot](https://raw.githubusercontent.com/bishara74/merge-JS-terminal/main/images/game.png)
+![Game Screenshot](images/game.png)
+![Game Screenshot](images/main-menu.png)
 
 Merge JS Terminal is an interactive, browser-based puzzle game where players merge technology icons to discover their next stage of evolution. Starting with basic elements, players combine identical tiles on a grid to unlock more advanced technologies, learning about their history along the way. The game features multiple difficulty levels, a scoring system, and a local leaderboard.
 
